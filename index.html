@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E0E0E">
+<title>Amor Financiero · Compra de vivienda en España siendo no residente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0E0E0E; --gold:#BEA561; --emerald:#2E7D5A; --cream:#F6F4EF;
+    --white:#FAFAF8; --grey:#6F6F6F; --ink:#403d39; --footer:#0A0A0A;
+    --serif:'Cormorant Garamond',Georgia,serif;
+    --sans:'Raleway','Helvetica Neue',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0;}
+  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; width:100%; max-width:100%; overflow-x:hidden; }
+  body{
+    font-family:var(--sans); font-weight:300;
+    font-size:clamp(16px,4.2vw,17px); line-height:1.72; color:var(--ink);
+    background:var(--cream); -webkit-font-smoothing:antialiased;
+    overflow-x:hidden; overflow-wrap:break-word; word-break:normal;
+  }
+  img{ max-width:100%; height:auto; }
+  h1,h2,h3,.editorial{ font-family:var(--serif); font-weight:600; color:var(--black); hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word; }
+  strong{ font-weight:600; color:var(--black); }
+  em{ font-style:italic; }
+  .wrap{ max-width:720px; margin:0 auto; padding:0 22px; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--black); color:var(--cream);
+    text-align:center; padding:clamp(54px,12vw,90px) 22px clamp(48px,10vw,76px);
+  }
+  .hero img{ width:clamp(78px,22vw,104px); height:auto; display:block; margin:0 auto clamp(26px,7vw,38px); opacity:.95; }
+  .eyebrow{
+    font-family:var(--sans); font-weight:500; font-size:clamp(10px,3vw,12px);
+    letter-spacing:.28em; text-transform:uppercase; color:var(--gold);
+    display:block; line-height:1.6;
+  }
+  .hero h1{
+    color:var(--cream); font-size:clamp(1.85rem,7vw,2.7rem); line-height:1.1;
+    letter-spacing:-.01em; margin:clamp(20px,6vw,30px) 0 clamp(14px,4vw,20px);
+  }
+  .hero .sub{
+    font-family:var(--serif); font-style:italic; font-weight:500;
+    font-size:clamp(1.1rem,4.6vw,1.45rem); color:rgba(246,244,239,.82); line-height:1.45;
+  }
+  .hr-gold{ width:54px; height:1px; background:var(--gold); border:none; margin:clamp(30px,8vw,42px) auto; }
+  .hero .meta{ font-size:clamp(13px,3.6vw,14px); color:rgba(246,244,239,.62); line-height:1.95; overflow-wrap:break-word; }
+  .hero .meta .lbl{ color:var(--gold); letter-spacing:.12em; text-transform:uppercase; font-size:11px; font-weight:500; }
+  .hero .meta strong{ color:var(--cream); }
+  .hero .anchor{
+    font-family:var(--serif); font-style:italic; font-size:clamp(1.05rem,4.4vw,1.3rem);
+    color:rgba(246,244,239,.7); line-height:1.5; margin-top:clamp(34px,9vw,46px);
+  }
+
+  /* ---------- SECCIONES ---------- */
+  section.block{ padding:clamp(40px,10vw,64px) 0; border-bottom:1px solid rgba(190,165,97,.18); }
+  section.block:last-of-type{ border-bottom:none; }
+  .snum{
+    font-family:var(--sans); font-weight:500; font-size:11px;
+    letter-spacing:.3em; text-transform:uppercase; color:var(--gold);
+    display:block; margin-bottom:16px;
+  }
+  h2{ font-size:clamp(1.55rem,6.5vw,2.1rem); line-height:1.16; margin-bottom:18px; }
+  h3{ font-family:var(--sans); font-weight:600; font-size:clamp(1.02rem,4.4vw,1.12rem);
+      color:var(--black); margin:26px 0 8px; letter-spacing:.005em; }
+  .lead{
+    font-family:var(--serif); font-style:italic; font-size:clamp(1.2rem,5vw,1.5rem);
+    color:var(--black); line-height:1.45; margin-bottom:22px;
+  }
+  p{ margin-bottom:14px; }
+
+  ul.list{ list-style:none; margin-bottom:14px; }
+  ul.list li{ position:relative; padding-left:20px; margin-bottom:11px; }
+  ul.list li::before{ content:""; position:absolute; left:0; top:11px; width:6px; height:6px; background:var(--gold); border-radius:50%; }
+
+  /* tags */
+  .tag{ display:inline-block; font-family:var(--sans); font-weight:600; font-size:10.5px;
+        letter-spacing:.08em; text-transform:uppercase; padding:3px 11px; border-radius:3px;
+        vertical-align:middle; white-space:nowrap; }
+  .tag-rec{ color:#fff; background:var(--emerald); }
+  .tag-cau{ color:var(--black); background:var(--gold); }
+  .tag-no{ color:#fff; background:var(--grey); }
+
+  /* callouts */
+  .callout{ border-left:3px solid var(--gold); background:rgba(190,165,97,.07);
+            padding:20px 22px; margin:22px 0; border-radius:0 6px 6px 0; }
+  .callout.warn{ border-left-color:var(--emerald); background:rgba(46,125,90,.07); }
+  .callout .k{ font-family:var(--sans); font-weight:600; font-size:11px; letter-spacing:.14em;
+               text-transform:uppercase; color:var(--gold); display:block; margin-bottom:10px; }
+  .callout.warn .k{ color:var(--emerald); }
+  .callout p:last-child{ margin-bottom:0; }
+
+  /* cards (fases / costes / honorarios) — responsive nativo */
+  .rows{ margin:18px 0; }
+  .row{ display:flex; flex-wrap:wrap; gap:4px 16px; justify-content:space-between;
+        padding:14px 0; border-bottom:1px solid rgba(14,14,14,.09); }
+  .row:first-child{ border-top:1px solid rgba(190,165,97,.4); }
+  .row .rk{ font-weight:500; color:var(--black); flex:1 1 60%; min-width:180px; }
+  .row .rk small{ display:block; font-weight:300; color:var(--grey); font-size:13px; line-height:1.5; margin-top:3px; }
+  .row .rv{ font-weight:600; color:var(--gold); flex:0 0 auto; text-align:right; white-space:normal; }
+  .row.total{ background:rgba(190,165,97,.07); padding:14px 14px; border-bottom:none; border-radius:5px; margin-top:4px; }
+  .row.total .rv{ color:var(--black); }
+
+  .card{ border:1px solid rgba(190,165,97,.4); border-radius:7px; padding:20px 22px; margin:14px 0; background:var(--white); }
+  .card .ct{ font-weight:600; color:var(--black); font-size:1.02rem; margin-bottom:6px; }
+  .card .cp{ color:var(--gold); font-weight:600; font-size:1.25rem; font-family:var(--serif); }
+  .card small{ color:var(--grey); font-size:13.5px; line-height:1.55; display:block; }
+
+  .note{ font-size:13.5px; color:var(--grey); line-height:1.6; margin-top:10px; }
+
+  ul.laws{ list-style:none; }
+  ul.laws li{ position:relative; padding-left:18px; margin-bottom:10px; font-size:14.5px; line-height:1.6; }
+  ul.laws li::before{ content:""; position:absolute; left:0; top:9px; width:5px; height:5px; background:var(--gold); border-radius:50%; }
+
+  /* cierre */
+  .close{ background:var(--black); color:var(--cream); padding:clamp(48px,11vw,72px) 0; }
+  .close .eyebrow{ text-align:center; }
+  .close h2{ color:var(--cream); text-align:center; font-size:clamp(1.6rem,7vw,2.2rem); margin:16px 0 22px; }
+  .close p{ color:rgba(246,244,239,.74); }
+  .close .sign{ font-family:var(--serif); font-size:1.5rem; color:var(--cream); margin-top:30px; }
+  .close .role{ font-family:var(--sans); font-size:13px; letter-spacing:.06em; color:var(--gold); }
+  .close .disc{ font-size:12px; color:rgba(246,244,239,.46); line-height:1.65; margin-top:34px;
+                border-top:1px solid rgba(190,165,97,.25); padding-top:22px; }
+  .close .disc strong{ color:var(--gold); }
+  .close .hr-gold{ margin:30px auto; }
+
+  .pdflink{ display:inline-block; margin-top:8px; font-family:var(--sans); font-weight:600; font-size:13px;
+            letter-spacing:.1em; text-transform:uppercase; color:var(--gold); text-decoration:none;
+            border:1px solid var(--gold); padding:12px 26px; border-radius:3px; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img src="logo-af.png" alt="Amor Financiero">
+  <span class="eyebrow">Amor Financiero · Asesoría patrimonial</span>
+  <h1>Compra de vivienda en España siendo no residente</h1>
+  <p class="sub">Estrategia legal y fiscal para una pareja de nacionalidad ucraniana</p>
+  <hr class="hr-gold">
+  <div class="meta">
+    <span class="lbl">Documento confidencial</span><br>
+    Preparado para: <span style="color:rgba(246,244,239,.4)">— cliente —</span><br>
+    Elaborado por: <strong>Xavi Riera</strong> · Amor Financiero<br>
+    13 de junio de 2026 · datos verificados a esa fecha
+  </div>
+  <p class="anchor">«Claridad antes que prisa.<br>Estructura antes que atajo.»</p>
+</header>
+
+<main class="wrap">
+
+  <!-- 01 -->
+  <section class="block">
+    <span class="snum">01 · Situación inicial</span>
+    <h2>El punto de partida</h2>
+    <p class="lead">Una pareja de nacionalidad ucraniana, no residente en España, desea comprar una vivienda pagándola con dinero lícito ya declarado en Ucrania.</p>
+    <p>Cuatro preguntas a resolver, y este documento responde una a una:</p>
+    <ul class="list">
+      <li><strong>¿Pueden comprar?</strong> Sí, sin autorización previa: la inversión inmobiliaria de un extranjero no residente es libre en España.</li>
+      <li><strong>¿Cómo traen el dinero desde Ucrania legalmente?</strong> Es el verdadero condicionante del caso.</li>
+      <li><strong>¿Cómo lo hacen sin desplazarse a España?</strong> Mediante representación notarial.</li>
+      <li><strong>¿Cuál es la forma de compra más eficiente</strong> y qué permisos necesitan?</li>
+    </ul>
+    <div class="callout">
+      <span class="k">Dos verdades que conviene fijar desde el principio</span>
+      <p><strong>1. Comprar una vivienda ya no concede residencia.</strong> La «Golden Visa» por inversión inmobiliaria se derogó y dejó de existir el 3 de abril de 2025. Ser propietario y residir son hoy dos planos legales independientes.</p>
+      <p><strong>2. El cuello de botella está en Ucrania, no en España.</strong> La ley marcial limita la salida de capital al extranjero, y eso marca el ritmo de toda la operación.</p>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="block">
+    <span class="snum">02 · Resumen ejecutivo</span>
+    <h2>La recomendación, en breve</h2>
+    <ul class="list">
+      <li><strong>La operación es viable y plenamente legal</strong>, siempre que se documente con rigor el origen de los fondos.</li>
+      <li><strong>Forma recomendada:</strong> comprar como <strong>personas físicas</strong> si es vivienda de uso propio. Lo más simple, transparente y barato. &nbsp;<span class="tag tag-rec">Recomendado</span></li>
+      <li><strong>Si es para alquiler o inversión</strong>, se valora una <strong>sociedad limitada española</strong> (ventaja fiscal real en ese supuesto). &nbsp;<span class="tag tag-cau">Alternativa</span></li>
+      <li><strong>Estructuras en el extranjero</strong> (tipo sociedad en Estonia) para «pagar menos»: <strong>no aportan ahorro</strong> y añaden riesgo. &nbsp;<span class="tag tag-no">Descartado</span></li>
+      <li><strong>Sin desplazarse:</strong> todo puede firmarse desde Ucrania con un poder notarial especial.</li>
+      <li><strong>El dinero</strong> se transfiere por vía bancaria dentro del límite anual que permite el banco central ucraniano.</li>
+    </ul>
+    <p class="lead">En una frase: se puede hacer, bien y a plena luz. El arte está en el orden y en los tiempos.</p>
+  </section>
+
+  <!-- 03 -->
+  <section class="block">
+    <span class="snum">03 · Cómo traer el dinero desde Ucrania</span>
+    <h2>La pieza que marca el ritmo</h2>
+    <p>Bajo la ley marcial vigente, el Banco Nacional de Ucrania restringe la salida de capital. La vía legal para invertir en el extranjero es el llamado <strong>«e-limit»</strong>.</p>
+    <ul class="list">
+      <li><strong>Límite: 200.000 € por persona y año natural</strong>, que cubre expresamente la compra de inmueble residencial fuera de Ucrania. La pareja dispone de <strong>hasta 400.000 € al año en conjunto</strong>.</li>
+      <li>Para importes superiores, se <strong>escalona en dos años naturales</strong> (p. ej. diciembre + enero) o se emplean fondos que ya estuvieran fuera de Ucrania (esos no tienen tope).</li>
+      <li>Operativa: solicitud del e-limit en el banco ucraniano → <strong>transferencia bancaria nominativa</strong> a la cuenta española. Nunca en efectivo.</li>
+    </ul>
+    <h3>En el lado español</h3>
+    <ul class="list">
+      <li>Traer dinero propio <strong>no genera ningún impuesto</strong>.</li>
+      <li>El banco aplicará control de prevención de blanqueo y <strong>exigirá justificar el origen de los fondos</strong>.</li>
+      <li>Cruzar la frontera con 10.000 € o más en efectivo obliga a presentar el <strong>modelo S-1</strong> (no hacerlo: incautación y multa).</li>
+    </ul>
+    <div class="callout">
+      <span class="k">El factor que más operaciones bloquea</span>
+      <p>Antes de mover un euro, preparar un <strong>dossier de origen de fondos</strong>: declaraciones fiscales ucranianas, extractos bancarios, contratos que justifiquen el dinero, confirmación del e-limit y comprobante de la transferencia — traducido y apostillado. Una cadena documental continua «origen lícito → cuenta española» convierte un posible bloqueo en un simple trámite.</p>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="block">
+    <span class="snum">04 · Comprar sin viajar a España</span>
+    <h2>El poder notarial, bien hecho</h2>
+    <p class="lead">No necesitan venir. Otorgan un poder a un abogado de confianza en España, que tramita el NIE y firma por ellos.</p>
+    <ul class="list">
+      <li><strong>Vía recomendada:</strong> poder otorgado <strong>ante notario español por videoconferencia</strong>. Al ser documento público español, <strong>evita apostilla y traducción jurada</strong>; el idioma se cubre con intérprete en la videollamada. &nbsp;<span class="tag tag-rec">Más rápido</span></li>
+      <li><strong>Condición crítica:</strong> debe ser un <strong>poder especial</strong> con facultades tasadas. La ley no permite otorgar poderes generales por videoconferencia. Un poder por cada cónyuge.</li>
+      <li><strong>Alternativa:</strong> poder ante notario ucraniano con apostilla de La Haya y traducción jurada (más lento; la sección consular española para Ucrania opera de forma limitada desde Varsovia por el conflicto).</li>
+      <li>El apoderado solicita el <strong>NIE</strong> de ambos (imprescindible para comprar), abre la cuenta y firma arras y escritura.</li>
+    </ul>
+    <h3>El poder debe incluir, como mínimo</h3>
+    <p>Solicitar y recoger el NIE · abrir cuenta de no residente · firmar arras y escritura del inmueble · declarar medios de pago y origen de fondos · solicitar hipoteca (si la hubiera) · liquidar impuestos y representar ante Hacienda, Catastro y Registro.</p>
+    <p class="note">Plazo orientativo del NIE por representante: 2–3 semanas. Tasa oficial: 9,84 € por persona.</p>
+  </section>
+
+  <!-- 05 -->
+  <section class="block">
+    <span class="snum">05 · Forma de adquisición</span>
+    <h2>La decisión que más dinero ahorra</h2>
+    <h3>Si la vivienda es para uso propio &nbsp;<span class="tag tag-rec">Recomendado</span></h3>
+    <p>Comprar <strong>como personas físicas</strong>. Ninguna sociedad mejora la fiscalidad de una vivienda de uso propio; al contrario, todas la empeoran (el uso por el socio se considera operación vinculada y encarece). Como no residentes tributarán por el <strong>IRNR</strong> (modelo 210): una pequeña renta imputada anual y el IBI municipal.</p>
+    <h3>Si el destino es alquiler o inversión &nbsp;<span class="tag tag-cau">Alternativa válida</span></h3>
+    <p>Aquí sí cobra sentido una <strong>sociedad limitada española</strong>: tributa por el Impuesto sobre Sociedades a tipo reducido de microempresa <strong>(19 % sobre los primeros 50.000 € de beneficio y 21 % sobre el resto, ejercicio 2026)</strong>, deduce gastos y amortizaciones y difiere el impuesto hasta repartir dividendos. Más eficiente y limpia que cualquier sociedad extranjera.</p>
+    <p class="note">Una SL no exime del NIE: sus socios y administrador extranjeros lo necesitan igualmente.</p>
+    <div class="callout warn">
+      <span class="k">Lo que NO funciona</span>
+      <p><strong>Comprar a través de una sociedad en Estonia (o similar) no ahorra impuestos.</strong> El inmueble está en España y por ello tributa en España siempre — la jurisdicción de la sociedad no cambia nada y añade coste y riesgo de simulación. Descartado.</p>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section class="block">
+    <span class="snum">06 · Detalle que evita un problema futuro</span>
+    <h2>Blindaje del régimen matrimonial</h2>
+    <p>El régimen matrimonial legal en Ucrania es de <strong>comunidad de bienes</strong>: lo adquirido durante el matrimonio es común y, llegado el día, <strong>ambos cónyuges deberán consentir la venta</strong>.</p>
+    <ul class="list">
+      <li>En la compra basta con declararlo ante el notario.</li>
+      <li><strong>Recomendación preventiva:</strong> obtener ya el <strong>certificado de matrimonio apostillado y traducido</strong> y fijar con el notario <em>cómo</em> adquieren (por mitades indivisas o en comunidad conyugal). Una gestión barata hoy evita un bloqueo costoso en una venta futura.</li>
+    </ul>
+    <p class="note">Punto a confirmar antes de la firma con una nota breve de jurista ucraniano que cite el articulado vigente — incluido en el servicio.</p>
+  </section>
+
+  <!-- 07 -->
+  <section class="block">
+    <span class="snum">07 · Calendario estimado</span>
+    <h2>Tiempos de la operación</h2>
+    <div class="rows">
+      <div class="row"><span class="rk"><strong>0.</strong> Dossier de fondos + decisión de uso<small>Depende de obtener la documentación en Ucrania</small></span><span class="rv">1–2 sem.</span></div>
+      <div class="row"><span class="rk"><strong>1.</strong> Poder especial + NIE<small>En paralelo al dossier</small></span><span class="rv">poder 1–3 d · NIE 2–3 sem.</span></div>
+      <div class="row"><span class="rk"><strong>2.</strong> Blindaje matrimonial<small>Apostilla del certificado de matrimonio</small></span><span class="rv">1–2 sem.</span></div>
+      <div class="row"><span class="rk"><strong>3.</strong> Compra (arras → escritura)<small>Una vez elegido el inmueble</small></span><span class="rv">2–6 sem.</span></div>
+      <div class="row"><span class="rk"><strong>4.</strong> Post-compra (recurrente)<small>IRNR modelo 210 e IBI</small></span><span class="rv">anual</span></div>
+    </div>
+    <div class="callout">
+      <span class="k">Atención al ritmo del dinero</span>
+      <p>Si el importe a transferir supera ~400.000 €, el límite anual ucraniano obliga a <strong>repartir las transferencias en dos años naturales</strong>. Conviene planificar el calendario de pagos antes de comprometer fechas con el vendedor.</p>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section class="block">
+    <span class="snum">08 · Costes de la operación</span>
+    <h2>Qué cuesta y qué cobramos</h2>
+    <h3>Costes oficiales (los paga el comprador)</h3>
+    <div class="rows">
+      <div class="row"><span class="rk">Impuesto de compra — ITP (2.ª mano) o IVA 10 % + AJD (obra nueva)</span><span class="rv">ITP ≈ 4–13 % *</span></div>
+      <div class="row"><span class="rk">Notaría</span><span class="rv">600–1.200 €</span></div>
+      <div class="row"><span class="rk">Registro de la Propiedad</span><span class="rv">400–700 €</span></div>
+      <div class="row"><span class="rk">Gestoría</span><span class="rv">300–600 €</span></div>
+      <div class="row"><span class="rk">NIE (2 personas)</span><span class="rv">≈ 20 €</span></div>
+      <div class="row"><span class="rk">Poder notarial por videoconferencia (2)</span><span class="rv">100–300 €</span></div>
+      <div class="row"><span class="rk">Apostillas y traducciones juradas</span><span class="rv">300–800 €</span></div>
+      <div class="row total"><span class="rk"><strong>Provisión total recomendada (impuestos + gastos)</strong></span><span class="rv"><strong>≈ 10–13 % del precio</strong></span></div>
+    </div>
+    <p class="note">* El impuesto exacto se calcula al conocer la comunidad autónoma y el precio del inmueble. La base se toma sobre el valor de referencia catastral si supera el precio escriturado.</p>
+
+    <h3>Honorarios de Amor Financiero &nbsp;<span class="tag tag-cau">Propuesta · a confirmar</span></h3>
+    <div class="card">
+      <div class="ct">Gestión integral «llave en mano»</div>
+      <div class="cp">3.500 – 6.000 € <small style="display:inline">+ IVA</small></div>
+      <small>Coordinación completa: NIE, poder, cuenta, dossier de fondos, fiscalidad, notaría y registro. Sin búsqueda del inmueble.</small>
+    </div>
+    <div class="card">
+      <div class="ct">Acompañamiento completo «personal shopper»</div>
+      <div class="cp">2 – 3 % del precio <small style="display:inline">+ IVA (mín. 6.000 €)</small></div>
+      <small>Todo lo anterior + búsqueda, selección y negociación del inmueble.</small>
+    </div>
+    <p class="note">Cifras orientativas, pendientes de confirmar según el alcance final acordado con el cliente.</p>
+  </section>
+
+  <!-- 09 -->
+  <section class="block">
+    <span class="snum">09 · En qué se apoya este documento</span>
+    <h2>Base normativa y verificación</h2>
+    <p>Cada afirmación se sostiene sobre normativa y fuente oficial, verificada el <strong>13 de junio de 2026</strong>:</p>
+    <ul class="laws">
+      <li><strong>Fin de la Golden Visa:</strong> Ley Orgánica 1/2025 (en vigor 3 de abril de 2025), que deroga la residencia por inversión de la Ley 14/2013.</li>
+      <li><strong>Libertad de inversión extranjera:</strong> Real Decreto 571/2023 (declaración posterior si supera 500.000 €).</li>
+      <li><strong>Prevención de blanqueo:</strong> Ley 10/2010 (origen de fondos; titular real).</li>
+      <li><strong>Movimientos de efectivo:</strong> modelo S-1 (umbral 10.000 € en frontera).</li>
+      <li><strong>Tributación de no residentes:</strong> IRNR modelo 210 — 24 % para extracomunitarios; renta imputada 1,1–2 % del valor catastral.</li>
+      <li><strong>Impuesto sobre Sociedades:</strong> microempresa 19 % + 21 % (ejercicio 2026, escala transitoria DT 44.ª LIS).</li>
+      <li><strong>ITP / IVA-AJD:</strong> tributación de la compra según comunidad autónoma; base = valor de referencia catastral.</li>
+      <li><strong>Poder por videoconferencia:</strong> artículo 17 ter de la Ley del Notariado (Ley 11/2023) — admite poderes especiales, no generales.</li>
+      <li><strong>Régimen matrimonial:</strong> comunidad de bienes (Código de Familia de Ucrania), reconocido por jurisprudencia española.</li>
+      <li><strong>Control de capitales en Ucrania:</strong> «e-limit» de 200.000 €/año del Banco Nacional de Ucrania (ley marcial).</li>
+      <li><strong>Residencia legal alternativa:</strong> protección temporal de desplazados ucranianos, prorrogada hasta el 4 de marzo de 2027.</li>
+    </ul>
+    <div class="callout">
+      <span class="k">Dos matices de honestidad profesional</span>
+      <p><strong>No existe hoy un convenio de doble imposición España-Ucrania en vigor</strong> (firmado en 2020, aún sin ratificar). No afecta a los impuestos del inmueble —que se pagan en España en cualquier caso— pero impide invocar convenio alguno; una eventual doble imposición se resolvería por la norma interna ucraniana.</p>
+      <p>La <strong>deducción de gastos del alquiler para extracomunitarios</strong> (sentencia de la Audiencia Nacional de 2025) es una oportunidad real pero <strong>no un derecho consolidado</strong>: Hacienda aún se opone. Se aplicaría como estrategia con riesgo controlado.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- CIERRE -->
+<footer class="close">
+  <div class="wrap">
+    <span class="eyebrow">Amor Financiero · Conciencia y estructura</span>
+    <h2>Un camino claro, a plena luz</h2>
+    <p>Este documento traduce una operación compleja —capital transfronterizo, normativa de dos países, fiscalidad internacional— en un plan ordenado y verificado. No hay atajos ni humo: hay estructura, base legal y acompañamiento.</p>
+    <p>Amor Financiero coordinaría en España la totalidad del proceso, para que la pareja no tenga que lidiar con la maquinaria administrativa desde la distancia.</p>
+    <div style="text-align:center">
+      <p class="sign">Xavi Riera</p>
+      <p class="role">Amor Financiero · Asesoría patrimonial consciente</p>
+    </div>
+    <p class="disc">
+      Análisis jurídico-fiscal elaborado por Xavi Riera con el apoyo de los sistemas de inteligencia <strong>FISCUS</strong> (fiscalidad) y <strong>LEXIA</strong> (derecho), verificado contra fuentes oficiales (BOE, AEAT, DGSJFP, Banco Nacional de Ucrania) a 13 de junio de 2026.
+      Documento informativo y orientativo; no sustituye el asesoramiento de un abogado o asesor fiscal colegiado para la operación concreta. Determinados extremos —en especial el régimen matrimonial ucraniano y el tipo impositivo autonómico— deben confirmarse antes de la firma. Confidencial, dirigido exclusivamente a su destinatario.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
